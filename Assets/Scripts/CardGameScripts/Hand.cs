@@ -19,7 +19,7 @@ public class Hand : MonoBehaviour
     }*/
     /*private IEnumerator UpdateCardPositions()
     {
-        if (CardData.count = 0) yield break;
+        if (CardData.count == 0) yield break;
         float cardSpacing = 1f/ maxHand;
         float firstCardPosition = 0.5f - (CardData.count - 1) * cardSpacing / 2f;
         Spline spline = splineContainer.Spline;
